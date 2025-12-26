@@ -21,7 +21,7 @@ I focus on **learning by building** — to understand how things work under the 
 From clean UIs to scalable backends, I like connecting all the pieces together.
 
 - 💻 Currently exploring:
-  - **Blockchain (Solidity & Smart Contracts)**
+  - **EVM-compatible blockchains**
   - **Full-stack apps with Next.js & TypeScript**
   - **AI-powered features** for real use cases
 ---
