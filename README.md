@@ -5,22 +5,18 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
 </h1>
 
-<br>
-
 <p align="center">
   Developer • Builder • Ships Projects
 </p>
 
-<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="35">
-&nbsp; <strong>About Me</strong>
+<img src="https://raw.githubusercontent.com/SteponasK/SteponasK/refs/heads/main/README-images/animation-banner.gif">
+&nbsp; 
 
-<img align="right" width="200px" src="https://media.tenor.com/XP4tw9P1yFoAAAAM/dedsec.gif"/>
+<strong>About Me</strong>
 
-I’m a **full-stack web developer** who enjoys building real-world products.  
-I focus on **learning by building** — to understand how things work under the hood.  
-From clean UIs to scalable backends, I like connecting all the pieces together.
+I’m a **full-stack web developer** who enjoys building real-world products. I focus on **learning by building** — to understand how things work under the hood. From clean UIs to scalable backends, I like connecting all the pieces together.
 
-- 💻 Currently exploring:
+💻 Currently exploring:
   - **EVM-compatible blockchains**
   - **Full-stack apps with Next.js & TypeScript**
   - **AI-powered features** for real use cases
